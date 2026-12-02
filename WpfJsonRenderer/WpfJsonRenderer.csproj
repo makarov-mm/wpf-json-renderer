@@ -9,4 +9,10 @@
     <Copyright>Copyright © 2026 Mykhailo Makarov</Copyright>
   </PropertyGroup>
 
+  <!-- The Canvas renderer belongs to the previous .NET Framework application. -->
+  <ItemGroup>
+    <Compile Remove="Presentation\PrimitiveRendererBase.cs;Presentation\Scene.xaml.cs" />
+    <Page Remove="Presentation\Scene.xaml" />
+  </ItemGroup>
+
 </Project>
