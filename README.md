@@ -1,17 +1,19 @@
 # Vector Scene Renderer
 
-A simple 2D vector graphics viewer implemented in **C# 14 / WPF (.NET 10)**.
-
-The application loads a scene description from a JSON file and renders basic geometric primitives such as lines, circles, and triangles.
+[![license MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![C#](https://img.shields.io/badge/C%23-239120)
+![.NET 10](https://img.shields.io/badge/.NET-10-512BD4?logo=dotnet&logoColor=white)
+![WPF](https://img.shields.io/badge/WPF-512BD4)
+![Windows](https://img.shields.io/badge/Windows-0078D6)
 
 [![GitHub Sponsors](https://img.shields.io/github/sponsors/makarov-mm?style=flat&logo=github)](https://github.com/sponsors/makarov-mm)
-[![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
-![C#](https://img.shields.io/badge/C%23-239120)
-![.NET](https://img.shields.io/badge/.NET-10-512BD4)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/makarov-mm/)
 [![Threads](https://img.shields.io/badge/Threads-000000?logo=threads&logoColor=white)](https://www.threads.net/@m.m.makarov)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?logo=instagram&logoColor=white)](https://www.instagram.com/m.m.makarov/)
-![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white)
+
+A simple 2D vector graphics viewer implemented in **C# 14 / WPF (.NET 10)**.
+
+The application loads a scene description from a JSON file and renders basic geometric primitives such as lines, circles, and triangles.
 
 ---
 
@@ -167,6 +169,4 @@ SOFTWARE.
 
 ## Support
 
-If you found this project interesting or useful, you can support my work:
-
-[![GitHub Sponsors](https://img.shields.io/github/sponsors/makarov-mm?style=flat&logo=github)](https://github.com/sponsors/makarov-mm)
+If you found this project interesting or useful, you can [support my work on GitHub Sponsors](https://github.com/sponsors/makarov-mm).
